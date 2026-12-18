@@ -1,0 +1,9 @@
+{
+  "name": "Block Shot",
+  "main": "index-1.html",
+  "window": {
+    "icon": "photo_5190453400557002849_x.ico",
+    "width": 1280,
+    "height": 720
+  }
+}
